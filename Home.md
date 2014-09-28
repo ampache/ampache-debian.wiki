@@ -43,4 +43,5 @@ git commit -a -m "Update upstream version"
 ```bash
 apt-get install debconf apache2 php5 php5-cli php5-gmp php5-curl php5-cgi php5-mysql php5-xmlrpc php5-json libapache2-mod-php5 ucf libjs-jquery libjs-jquery-cookie libjs-jquery-jplayer libjs-jquery-ui php-gettext libphp-phpmailer ttf-freefont php-getid3 php-openid
 dpkg -i ampache-common_3.x.x-1_all.deb ampache_3.x.x-1_all.deb
+chown -R www-data: /usr/share/ampache/www
 ```

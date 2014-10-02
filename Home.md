@@ -34,8 +34,8 @@ git rebase upstream
 
  * Edit control and changelog with correct information and versions
 ```bash
-vi debian/control
-vi debian/changelog
+DEBFULLNAME=YOURNAME DEBEMAIL=youremail@domain.com
+debchange -v $VERSION --distribution unstable "Your Changes"
 git commit -a -m "Update upstream version"
 ```
 

@@ -12,7 +12,7 @@ cd ampache-debian
 # Rebuild latest debian package
 
 ```bash
-apt-get install debhelper xz-utils po-debconf apache2-dev ucf dh-linktree libjs-jquery libjs-jquery-jplayer libjs-jquery-cookie libjs-jquery-ui php-gettext libphp-phpmailer ttf-freefont php-getid3 php-openid  git-pbuilder git-buildpackage
+apt-get install debhelper xz-utils po-debconf apache2-dev ucf dh-linktree libjs-jquery libjs-jquery-jplayer libjs-jquery-cookie libjs-jquery-ui php-gettext libphp-phpmailer ttf-freefont php-getid3 php-openid git-buildpackage
 ./debian/create_package.sh
 ```
 Generated .deb files are created in ../build/ directory.
